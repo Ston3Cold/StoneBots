@@ -1,6 +1,6 @@
 # StoneBots
 
-Bots for multiplayer games that never had them, or lost them, made by **Ston3Cold**.
+Bots for multiplayer games that never had them, made by **Ston3Cold**.
 
 Each game gets its own StoneBots edition: bots to play with and against, and whatever else it takes to keep the game playable (listen and dedicated servers, launchers, server lists).
 
@@ -8,7 +8,7 @@ Each game gets its own StoneBots edition: bots to play with and against, and wha
 
 | Game | Edition | Guide | Download |
 |---|---|---|---|
-| Aliens versus Predator Classic 2000 (Steam) | **StoneBots: AvP Classic 2000 Edition** | [Guide](AvP-Classic-2000#readme) | [Releases](https://github.com/Ston3Cold/StoneBots/releases?q=avp&expanded=true) |
+| Aliens versus Predator Classic 2000 (Steam) | **StoneBots: AvP Classic 2000 Edition** | [Full Guide](AvP-Classic-2000#readme) | [Releases](https://github.com/Ston3Cold/StoneBots/releases?q=avp&expanded=true) |
 
 More games are on the way.
 
